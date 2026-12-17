@@ -1,0 +1,10 @@
+﻿aiohttp>=3.10.0
+curl_cffi>=0.7.0
+tweepy-self>=1.12.0
+eth-account>=0.13.0
+SQLAlchemy>=2.0.30
+aiosqlite>=0.20.0
+pydantic>=2.8.0
+loguru>=0.7.2
+cryptography>=42.0.8
+argon2-cffi>=23.1.0

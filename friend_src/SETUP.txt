@@ -1,0 +1,40 @@
+Canopy setup
+============
+
+1. Unpack the archive.
+2. Open a terminal in the unpacked canopy folder.
+3. Create and activate a virtual environment:
+
+   Windows PowerShell:
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
+
+   Windows cmd:
+   python -m venv .venv
+   .venv\Scripts\activate.bat
+
+   Linux/macOS:
+   python3 -m venv .venv
+   source .venv/bin/activate
+
+4. Install dependencies:
+
+   pip install --upgrade pip
+   pip install -r requirements.txt
+
+5. Create local wallet config:
+
+   Windows:
+   copy wallets.example.json wallets.json
+
+   Linux/macOS:
+   cp wallets.example.json wallets.json
+
+6. Edit wallets.json and config.py for your own tokens, wallets, proxy and module flags.
+7. Run:
+
+   python main.py
+
+Notes:
+- data/, cache folders, local DB, old archives, backups, wallets.json and venv are not included.
+- config.py in this archive has Telegram token and Telegram user id cleared.

@@ -1,0 +1,35 @@
+[
+  {
+    "name": "wallet-1",
+    "private_key": "0xYOUR_EVM_PRIVATE_KEY",
+    "evm_address": "0xYourEvmAddress",
+    "canopy_address": "your_canopy_hex_address_without_0x",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "curl_impersonate": "chrome131",
+    "proxy": "http://user:pass@host:port",
+    "twitter_auth_token": "40_hex_auth_token",
+    "twitter_ct0": "x_csrf_token_from_browser_cookie",
+    "twitter_har_file": "data/x.com.har",
+    "twitter_proxy": "http://user:pass@host:port",
+    "referral_code": "undefined",
+    "claim_rule_id": "d6ecdaab-53a5-4b32-a937-57d3586d1730",
+    "tx_referer": "https://testnet.app.canopynetwork.org/trade",
+    "verify_tx_chain_id": 1,
+    "tx_template": {
+      "type": "send",
+      "msg": {
+        "fromAddress": "your_canopy_hex_address_without_0x",
+        "toAddress": "target_canopy_hex_address_without_0x",
+        "amount": 1000000
+      },
+      "fee": 10000,
+      "memo": "Automation test",
+      "networkID": 1,
+      "chainID": 1,
+      "signature": {
+        "publicKey": "precomputed_public_key_hex",
+        "signature": "precomputed_signature_hex"
+      }
+    }
+  }
+]
